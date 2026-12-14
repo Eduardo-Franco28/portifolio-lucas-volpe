@@ -1,28 +1,30 @@
+<p align="center">
+  <img src=".github/logo.svg" width="480" alt="Portfólio · Lucas Volpe">
+</p>
+
 # Portfólio · Lucas Volpe
 
-Portfólio pessoal de Lucas Volpe, suporte de TI em São Paulo (hardware, redes e JavaScript).
+Portfólio de Lucas Volpe, suporte de TI em São Paulo (hardware, redes e JavaScript). Tem uma topologia de rede que se conecta no scroll e um PC montado peça por peça na seção de projetos.
 
-Next.js (App Router) · TypeScript · Tailwind CSS · GSAP (ScrollTrigger, SplitText) · Lenis.
+## Stack
 
-## Rodar localmente
+- Next.js (App Router) com TypeScript
+- Tailwind CSS
+- GSAP (ScrollTrigger e SplitText) e Lenis
+- Deploy na Vercel
 
-```bash
-npm install
-npm run dev
-```
+## Arquitetura
 
-Abra http://localhost:3000.
+- `app/`: páginas e layout
+- `components/`: seções e animações do site
+- `content/`: todos os textos (perfil, projetos e skills), editáveis sem mexer nos componentes
+- `public/`: foto e currículo
 
-## Onde editar o conteúdo
+## Comandos
 
-Todo o texto do site fica em `content/`:
-
-- `content/profile.ts`: nome, título, status, textos do Sobre e do Contato, e-mail, links e foto
-- `content/projects.ts`: projetos (nome, descrição, tecnologias, links e qual tela animada mostrar)
-- `content/tech.ts`: cards de Skills (o ícone de cada um fica em `components/site/SkillIcon.tsx`)
-
-A foto fica em `public/lucas-volpe.webp` e o currículo deve ir em `public/cv/lucas-volpe-cv.pdf`.
-
-## Deploy
-
-O projeto está ligado à Vercel: cada push na branch principal publica uma nova versão.
+| Comando | Para que serve |
+| :-- | :-- |
+| `npm install` | instala as dependências |
+| `npm run dev` | sobe o site em http://localhost:3000 |
+| `npm run build` | gera a versão de produção |
+| `npm run lint` | checa o código |
